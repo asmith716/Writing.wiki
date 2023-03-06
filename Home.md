@@ -1,4 +1,9 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#my-topic-subtitle)
+
 # Heading 1
+
 Here is my text.
 
 | **Information type** | **Description** |
@@ -9,9 +14,14 @@ Here is my text.
 
 
 ## Heading 2
-
-### Heading 3
-
 Welcome to the Writing wiki!
 
 [alexandria.smith74@yahoo.com](mailto:alexandria.smith74@yahoo.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+### Heading 3
+
